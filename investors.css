@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap');
+*{
+  font-family: ,
+}
+nav{
+  /* background-color: blue; */
+  display: flex;
+  justify-content: space-between;
+  color: white;
+  padding: 20px 40px;
+img{
+  width: 90px;
+}
+    a{
+        color: white;
+        font-weight: bold;
+        padding: 20px;
+        text-decoration: none;
+    }
+    a:hover{
+        text-decoration: underline;
+        color:white;
+    }
+}
+body{
+  background: linear-gradient( #26008D);
+  background-color: rgb(78,43,157);
+  justify-content: center;
+  margin-top: 20px;
+
+  .car{
+  min-height: 100vh;
+  display: flex;
+  align-items: center;  
+  justify-content: space-between;
+  img{
+    width: 100%;
+    max-width: 500px;
+    border-radius: 8px;
+  }
+}
+    .hero-text {
+  max-width: 600px;
+  margin-right: 200px;
+}
+
+.hero-text h1 {
+  font-style: Bold, sans-serif;
+  font-size: 100px;
+  font-weight: 400;
+  line-height: 90px;
+  margin-bottom: 20px;
+  color: white;
+  gap: 150px;
+}
+
+/* .car-img{
+  display: flex;
+  align-items: center;
+  
+  gap: 60px;
+  width: 100%;
+}
+
+.car-image img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 8px;
+} */
+}
+/* body{
+  background-color: rgb(78, 43, 157);
+  background-image: linear-gradient(135deg, #3a0ca3, #6a4c93);
+  .rose{
+    display: flex;
+    justify-content: space-between;
+     padding: 80px 100px; 
+    
+      }
+      .img-left img {
+          width: 100%;
+          max-width: 500px;
+          border-radius: 8px;
+        }
+        .img-right{      
+          max-width: 600px;
+        } */
+    /* h1{
+          font-size: 100px;
+          font-weight: 800;
+          line-height: 1.1;
+          color: rgb(255, 255, 255);
+          font-family:Bold, sans-serif;
+          gap: 40px;
+          margin-bottom: 20px;
+        }
+        p{
+          font-family: Regular, sans-serif;
+          font-size: 18px;
+          font-weight: 400;
+          line-height: 27px;
+          color: rgb(255, 255, 255);
+        }
+
+      
+} */

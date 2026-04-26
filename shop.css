@@ -1,0 +1,52 @@
+*{
+     margin: 0; 
+    padding: 0;
+    box-sizing: border-box;  
+}
+nav{
+   display: flex;
+   background-color: black; 
+   justify-content: center;
+   align-items: center;
+
+
+   img{
+    width: 40px;
+   }
+}
+input{
+    width: 350px;
+    height:60px ;
+    border-radius: 60px;
+    /* border: 1px solid none; */
+    background-color: transparent;
+}
+
+p{
+    color: grey;
+}
+p:hover{
+    color: white;
+}
+button{
+    background-color: white;
+    width: 150px;
+    height:60px ;
+    border-radius: 70px;
+}
+button:hover{
+    background-color:rgb(240, 237, 237);
+}
+body{
+    background-color: aqua;
+    .color-2{
+    background-color: blueviolet;
+    width: 50px;
+}
+}
+.rose{
+width: 40px;
+height: 40px;
+background-color: grey;
+border-radius: 30px;
+}
